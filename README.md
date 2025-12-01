@@ -1,6 +1,5 @@
 <div align="center">
   <!-- Thay thế bằng URL logo Lab của bạn -->
-  <img src="[URL_TO_YOUR_LAB_LOGO]" alt="QASCOM Lab Logo" width="180" style="border-radius: 50%;"/>
   <h1>QASCOM Lab</h1>
   <h2>Quantum-AI-Space Communications</h2>
   
